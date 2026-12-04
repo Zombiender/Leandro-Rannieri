@@ -1,22 +1,17 @@
+# Repositório de perfil
 <div align="center">
 
-<table>
-<tr>
-<td width="190" align="center">
-<img src="assets/profile.jpg" width="160" alt="Foto de perfil de Leandro Rannieri" />
-</td>
-<td align="left">
-<h1>Leandro Rannieri</h1>
+<img src="assets/profile.jpg" width="210" alt="Foto de perfil de Leandro Rannieri" />
+
+<h1>Leandro Rannieri Mendes Carvalho</h1>
 <p><strong>Estudante de Análise e Desenvolvimento de Sistemas</strong></p>
 <p>Desenvolvimento de Software · Java · Python · JavaScript</p>
-<p>
-<a href="https://github.com/leandrorannieri"><img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/leandro-rannieri-mendes-carvalho-4a8b9a174/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/Rannyery29/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=flat-square&logo=instagram&logoColor=E5A5D5" alt="Instagram"></a>
-</p>
-</td>
-</tr>
-</table>
+
+<a href="https://github.com/leandrorannieri"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/leandro-rannieri-mendes-carvalho-4a8b9a174/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/Rannyery29/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E5A5D5" alt="Instagram"></a>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3000&pause=1100&color=58A6FF&center=true&vCenter=true&width=520&lines=Aprendendo+e+construindo+com+tecnologia;Java+%7C+Python+%7C+JavaScript;Evolu%C3%A7%C3%A3o+constante%2C+um+commit+por+vez." alt="Animação de texto" />
 
@@ -24,7 +19,7 @@
 
 ---
 
-## 01. Sobre mim
+## Sobre mim
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas**, interessado em programação, tecnologia e desenvolvimento de software.
 
@@ -32,9 +27,7 @@ Tenho explorado diferentes linguagens por meio de estudos e projetos práticos. 
 
 Atualmente, estudo e pratico principalmente **Java, Python e JavaScript**.
 
----
-
-## 02. Tecnologias
+## Tecnologias
 
 <div align="center">
 
@@ -48,54 +41,80 @@ Atualmente, estudo e pratico principalmente **Java, Python e JavaScript**.
 
 ---
 
-## 03. Projetos em destaque
+## Projetos em destaque
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [ConversorDeMoeda](https://github.com/leandrorannieri/ConversorDeMoeda)
+
+Aplicativo gráfico em Java Swing para conversão entre Real, Dólar, Euro e Peso Argentino.
+
+`Java` `Swing` `GUI`
+
+</td>
+<td width="50%" valign="top">
+
+### [AgendaDeContatos](https://github.com/leandrorannieri/AgendaDeContatos)
+
+Agenda em Java para cadastrar, validar, salvar e carregar contatos em arquivo de texto.
+
+`Java` `Arquivos`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SistemaDeCaixa](https://github.com/leandrorannieri/SistemaDeCaixa)
+
+Sistema de caixa em Java Swing com cadastro de produtos, registro de vendas e cálculo de troco.
+
+`Java` `Swing` `GUI`
+
+</td>
+<td width="50%" valign="top">
+
+### [BoletimJava](https://github.com/leandrorannieri/BoletimJava)
+
+Projeto de estudos desenvolvido em Java.
+
+`Java`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<a href="https://github.com/leandrorannieri/ConversorDeMoeda">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=leandrorannieri&repo=ConversorDeMoeda&theme=transparent&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Repositório ConversorDeMoeda" />
-</a>
-<a href="https://github.com/leandrorannieri/AgendaDeContatos">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=leandrorannieri&repo=AgendaDeContatos&theme=transparent&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Repositório AgendaDeContatos" />
-</a>
-<a href="https://github.com/leandrorannieri/SistemaDeCaixa">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=leandrorannieri&repo=SistemaDeCaixa&theme=transparent&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Repositório SistemaDeCaixa" />
-</a>
+<a href="https://github.com/leandrorannieri?tab=repositories">Ver todos os repositórios →</a>
 
-<br/>
+</div>
+
+---
+
+## GitHub
+
+<div align="center">
 
 <a href="https://github.com/leandrorannieri?tab=repositories">
-  <img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Ver todos os repositórios" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios-Ver%20projetos-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Ver repositórios" />
+</a>
+<a href="https://github.com/leandrorannieri?tab=stars">
+  <img src="https://img.shields.io/badge/Stars-Ver%20favoritos-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Ver stars" />
+</a>
+<a href="https://github.com/leandrorannieri?tab=overview">
+  <img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es-Ver%20atividade-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF" alt="Ver contribuições" />
 </a>
 
 </div>
 
----
-
-## 04. Estatísticas do GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=leandrorannieri&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leandrorannieri&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Linguagens mais utilizadas" />
-
-</div>
+> As estatísticas e o gráfico de contribuições nativos do GitHub ficam disponíveis diretamente na página do perfil. Preferi não inserir cartões de terceiros que possam voltar a apresentar imagens quebradas.
 
 ---
 
-## 05. Atividade e contribuições
-
-A animação abaixo é gerada pelo GitHub Actions deste repositório e atualizada automaticamente. Na primeira publicação, ela pode demorar alguns minutos para aparecer.
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/leandrorannieri/leandrorannieri/output/github-contribution-grid-snake-dark.svg" alt="Animação das contribuições do GitHub" width="100%" />
-
-</div>
-
----
-
-## 06. Contato
+## Vamos nos conectar?
 
 <div align="center">
 
@@ -110,7 +129,6 @@ A animação abaixo é gerada pelo GitHub Actions deste repositório e atualizad
 <sub>Construindo conhecimento e evoluindo a cada projeto.</sub>
 
 <br/>
-
 <sub>© 2026 Leandro Rannieri Mendes Carvalho</sub>
 
 </div>
